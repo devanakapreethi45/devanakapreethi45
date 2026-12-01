@@ -86,14 +86,6 @@ Built SQL and Python transformations that supported business reporting. Profiled
 
 ---
 
-## GitHub activity
-
-<div align="center">
-
-[![GitHub contribution streak](https://streak-stats.demolab.com?user=devanakapreethi45&theme=tokyonight&hide_border=true)](https://github.com/devanakapreethi45)
-
-</div>
-
 ## Connect with me
 
 <div align="center">
